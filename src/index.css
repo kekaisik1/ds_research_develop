@@ -6,14 +6,14 @@
   --bg-secondary: #12121a;
   --bg-card: rgba(255, 255, 255, 0.03);
   --bg-card-hover: rgba(255, 255, 255, 0.06);
-  
+
   --text-primary: #f0f0f5;
   --text-secondary: #a0a0b0;
   --text-muted: #6a6a7a;
-  
+
   --border-color: rgba(255, 255, 255, 0.08);
   --border-glow: rgba(255, 255, 255, 0.15);
-  
+
   /* Level Colors */
   --junior: #10b981;
   --junior-bg: rgba(16, 185, 129, 0.1);
@@ -21,15 +21,15 @@
   --middle-bg: rgba(245, 158, 11, 0.1);
   --research: #8b5cf6;
   --research-bg: rgba(139, 92, 246, 0.1);
-  
+
   /* Accent */
   --accent: #6366f1;
   --accent-glow: rgba(99, 102, 241, 0.3);
-  
+
   /* Spacing */
   --container-max: 1200px;
   --section-padding: 80px;
-  
+
   /* Effects */
   --glass-blur: blur(20px);
   --card-radius: 16px;
@@ -65,7 +65,7 @@ body::before {
   left: 0;
   right: 0;
   bottom: 0;
-  background: 
+  background:
     radial-gradient(ellipse at 20% 20%, rgba(99, 102, 241, 0.08) 0%, transparent 50%),
     radial-gradient(ellipse at 80% 80%, rgba(139, 92, 246, 0.08) 0%, transparent 50%),
     radial-gradient(ellipse at 50% 50%, rgba(16, 185, 129, 0.05) 0%, transparent 60%);
@@ -147,6 +147,45 @@ a:hover {
   border-color: var(--border-color);
 }
 
+/* Telegram Link Styles */
+.telegram-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(0, 136, 204, 0.15);
+  border: 1px solid #0088cc;
+  color: #0088cc !important;
+}
+
+.telegram-link:hover {
+  background: rgba(0, 136, 204, 0.25);
+  color: #00aaff !important;
+}
+
+.telegram-link svg {
+  width: 16px;
+  height: 16px;
+}
+
+.telegram-badge {
+  background: linear-gradient(135deg, rgba(0, 136, 204, 0.2) 0%, rgba(0, 136, 204, 0.1) 100%);
+  border: 1px solid #0088cc;
+  color: #00aaff !important;
+  margin-bottom: 16px;
+  transition: var(--transition-fast);
+}
+
+.telegram-badge:hover {
+  background: linear-gradient(135deg, rgba(0, 136, 204, 0.3) 0%, rgba(0, 136, 204, 0.2) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 136, 204, 0.3);
+}
+
+.telegram-badge svg {
+  width: 18px;
+  height: 18px;
+}
+
 /* Hero Section */
 .hero {
   padding: 100px 0 80px;
@@ -175,8 +214,17 @@ a:hover {
 }
 
 @keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(1.2); }
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.5;
+    transform: scale(1.2);
+  }
 }
 
 .hero-title {
@@ -197,8 +245,15 @@ a:hover {
 }
 
 @keyframes gradient-shift {
-  0%, 100% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
 }
 
 .hero-subtitle {
@@ -258,9 +313,17 @@ a:hover {
   border-radius: 50%;
 }
 
-.level-dot.junior { background: var(--junior); }
-.level-dot.middle { background: var(--middle); }
-.level-dot.research { background: var(--research); }
+.level-dot.junior {
+  background: var(--junior);
+}
+
+.level-dot.middle {
+  background: var(--middle);
+}
+
+.level-dot.research {
+  background: var(--research);
+}
 
 /* Topics Section */
 .topics-section {
@@ -378,8 +441,15 @@ a:hover {
 }
 
 @keyframes slideDown {
-  from { opacity: 0; transform: translateY(-10px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* Learning Path */
@@ -555,37 +625,37 @@ a:hover {
   :root {
     --section-padding: 48px;
   }
-  
+
   .navbar-links {
     display: none;
   }
-  
+
   .hero {
     padding: 60px 0 48px;
   }
-  
+
   .hero-stats {
     gap: 32px;
   }
-  
+
   .topic-header {
     padding: 16px;
   }
-  
+
   .topic-number {
     width: 36px;
     height: 36px;
     font-size: 0.875rem;
   }
-  
+
   .topic-title {
     font-size: 1rem;
   }
-  
+
   .topic-content {
     padding: 0 16px 16px;
   }
-  
+
   .level-legend {
     gap: 16px;
   }
