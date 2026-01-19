@@ -26,7 +26,7 @@ export const topics = [
             ],
             middle: [
                 {
-                    url: "https://harvard-ml-courses.github.io/cs181-web/static/cs181-textbook.pdf",
+                    url: "https://github.com/harvard-ml-courses/cs181-textbook/blob/master/Textbook.pdf",
                     title: "CS181 Textbook",
                     description: "Deeper 'real course' depth, good rigor"
                 },
